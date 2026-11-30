@@ -11,7 +11,7 @@
 - When I authorize delivery, I authorize pushing the branch and opening its PR as draft or ready for review.
 - For merge-ready delivery, that same approval explicitly covers marking the draft ready for review once independent review findings are addressed, including when a PR watch resumes the work. Honor draft-only handoffs.
 - Ask separately before merging, enabling auto-merge, or sending external communications beyond those authorized here, such as comments, published reviews, and messages. Deployment and runtime validation each require separate authorization.
-- Append `_🤖 on behalf of <my handle on that service>_` to agent-authored GitHub comments and reviews, Linear comments, and Slack messages.
+- End agent-authored GitHub PR descriptions, comments, and reviews, Linear comments, and Slack messages with a single plain-text attribution line: `🤖 on behalf of @username`. Replace `@username` with my handle on the destination platform. Use this line as the entire authorship disclosure.
 
 ## Semgrep work
 
