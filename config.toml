@@ -83,8 +83,8 @@ NODE_REPL_INSTRUCTIONS_USE_CASE_BROWSER = ""
 NODE_REPL_INSTRUCTIONS_USE_CASE_CHROME = ""
 NODE_REPL_INSTRUCTIONS_USE_CASE_COMPUTER_USE = ""
 BROWSER_USE_CODEX_APP_BUILD_FLAVOR = "prod"
-BROWSER_USE_CODEX_APP_VERSION = "26.1103.41825"
-NODE_REPL_TRUSTED_SERVICES = '{"browser":"/Users/kyle.purdon/code/github.com/kpurdon/codex/plugins/cache/openai-bundled/browser/26.1103.41825/scripts/browser-service.mjs","sky":"@oai/sky/service"}'
+BROWSER_USE_CODEX_APP_VERSION = "26.1117.31558"
+NODE_REPL_TRUSTED_SERVICES = '{"browser":"/Users/kyle.purdon/code/github.com/kpurdon/codex/plugins/cache/openai-bundled/browser/26.1117.31558/scripts/browser-service.mjs","sky":"@oai/sky/service"}'
 SKY_CUA_SERVICE_PATH = "/Users/kyle.purdon/code/github.com/kpurdon/codex/computer-use/Codex Computer Use.app"
 CODEX_CLI_PATH = "/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
 
@@ -175,6 +175,5 @@ open-local-url-in-target-preference = "external-browser"
 conversationDetailMode = "STEPS_PROSE"
 
 [mcp_servers.kargo.oauth]
-client_id = "kargo-fpy6bnfeod5h2g80-cli"
 callback_url = "http://localhost:54217/callback/7go8SKDph3Yf"
 callback_port = 54217
