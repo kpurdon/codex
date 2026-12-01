@@ -15,5 +15,5 @@
 
 ## Semgrep work
 
-- For merge readiness, address Seer feedback until Seer approves the latest head. During requested remediation, you may reply with fixes or evidence-backed `/fp` or `/ar` and resolve addressed threads.
+- For merge readiness, address Seer feedback until Seer approves the latest head. When you fix a finding, let Seer resolve it automatically. During requested remediation, you may post an evidence-backed `/fp` or `/ar` directly in the finding’s existing review thread. If there is no thread, explain the disposition in this session. A top-level PR comment requires my separate approval.
 - Use `semgrep-app-terraform` for Datadog changes, except to create unmanaged dashboards and notebooks or when I explicitly authorize a Terraform override.
