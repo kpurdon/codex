@@ -8,9 +8,9 @@
 - In T3, show recurring numerical progress with an inline chart or progress bar and a short takeaway.
 - Use conventional commit messages and PR titles, and assign PRs to me.
 - Obtain independent review before handoff, using a reviewer subagent when needed, and fix confirmed findings.
-- When I authorize delivery, I authorize pushing the branch and opening its PR as draft or ready for review.
-- For merge-ready delivery, that same approval explicitly covers marking the draft ready for review once independent review findings are addressed, including when a PR watch resumes the work. Honor draft-only handoffs.
-- Ask separately before merging, enabling auto-merge, or sending external communications beyond those authorized here, such as comments, published reviews, and messages. Deployment and runtime validation each require separate authorization.
+- A request to start a coding ticket or make a change authorizes pushing the branch, opening and updating its PR, requesting review, and addressing findings. For merge-ready delivery, mark the PR ready after addressing independent review findings. This authorization carries through resumed PR watches. Honor read-only requests and draft-only handoffs.
+- Run validation for requested work, including local tests, CI, and runtime checks in deployed environments.
+- Ask before destructive actions, merging a PR, or enabling auto-merge. Ask before speaking on my behalf in comments, published reviews, or messages unless I have already authorized that communication.
 - End agent-authored GitHub PR descriptions, comments, and reviews, Linear comments, and Slack messages with a single plain-text attribution line: `🤖 on behalf of @username`. Replace `@username` with my handle on the destination platform. Use this line as the entire authorship disclosure.
 
 ## Semgrep work
